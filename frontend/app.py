@@ -2134,7 +2134,7 @@ def create_app():
         with gr.Tabs() as fun_tabs:
             with gr.TabItem("Text", id=0):
                 with gr.Row() as vllm_prompt_input:
-                    input_prompt = gr.Textbox(placeholder='A famous quote', value='A famous quote', label="Prompt", show_label=False, visible=True),
+                    input_prompt = gr.Textbox(placeholder='A famous quote', value='A famous quote', label="Prompt", show_label=False, visible=True)
                 with gr.Row() as vllm_prompt:
                     prompt_btn = gr.Button("PROMPT")
                 with gr.Row() as vllm_prompt_output:
